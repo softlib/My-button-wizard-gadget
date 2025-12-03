@@ -1,0 +1,155 @@
+﻿<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+    <PropertyGroup>
+        <ProjectGuid>{E39FBB4D-BEB5-4A5D-A914-B9DDB6A517B0}</ProjectGuid>
+        <ProjectVersion>14.3</ProjectVersion>
+        <FrameworkType>VCL</FrameworkType>
+        <MainSource>我的按键精灵小工具.dpr</MainSource>
+        <Base>True</Base>
+        <Config Condition="'$(Config)'==''">Release</Config>
+        <Platform Condition="'$(Platform)'==''">Win32</Platform>
+        <TargetedPlatforms>1</TargetedPlatforms>
+        <AppType>Application</AppType>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Base' or '$(Base)'!=''">
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Base)'=='true') or '$(Base_Win32)'!=''">
+        <Base_Win32>true</Base_Win32>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win64' and '$(Base)'=='true') or '$(Base_Win64)'!=''">
+        <Base_Win64>true</Base_Win64>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Debug' or '$(Cfg_1)'!=''">
+        <Cfg_1>true</Cfg_1>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="('$(Platform)'=='Win32' and '$(Cfg_1)'=='true') or '$(Cfg_1_Win32)'!=''">
+        <Cfg_1_Win32>true</Cfg_1_Win32>
+        <CfgParent>Cfg_1</CfgParent>
+        <Cfg_1>true</Cfg_1>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Config)'=='Release' or '$(Cfg_2)'!=''">
+        <Cfg_2>true</Cfg_2>
+        <CfgParent>Base</CfgParent>
+        <Base>true</Base>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base)'!=''">
+        <Icon_MainIcon>$(BDS)\bin\delphi_PROJECTICON.ico</Icon_MainIcon>
+        <DCC_Namespace>System;Xml;Data;Datasnap;Web;Soap;Vcl;Vcl.Imaging;Vcl.Touch;Vcl.Samples;Vcl.Shell;$(DCC_Namespace)</DCC_Namespace>
+        <DCC_DcuOutput>.\$(Platform)\$(Config)</DCC_DcuOutput>
+        <DCC_ExeOutput>.\$(Platform)\$(Config)</DCC_ExeOutput>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win32)'!=''">
+        <DCC_Namespace>Winapi;System.Win;Data.Win;Datasnap.Win;Web.Win;Soap.Win;Xml.Win;Bde;$(DCC_Namespace)</DCC_Namespace>
+        <Manifest_File>$(BDS)\bin\default_app.manifest</Manifest_File>
+        <VerInfo_IncludeVerInfo>true</VerInfo_IncludeVerInfo>
+        <VerInfo_Locale>1033</VerInfo_Locale>
+        <DCC_UsePackage>dxRichEditInplaceRS17;JvGlobus;cxPivotGridChartRS17;JvMM;JvManagedThreads;ImageViewPkg;dxCoreRS17;dxPSDBTeeChartRS17;RaizeComponentsVcl;JvCrypt;dxPDFViewerRS17;dxPSTeeChartRS17;dxPScxSchedulerLnkRS17;dxPSdxGaugeControlLnkRS17;DBXInterBaseDriver;DataSnapServer;DataSnapCommon;PNGImageList;dxPScxTLLnkRS17;AditMathR_XE3;JvNet;JvDotNetCtrls;dxRibbonRS17;DbxCommonDriver;cxSchedulerWebServiceStorageRS17;vclimg;dxPSdxDBTVLnkRS17;dbxcds;JvXPCtrls;vcldb;cxExportRS17;dxPSCoreRS17;dxBarExtItemsRS17;dxGDIPlusRS17;dxNavBarRS17;dxSpreadSheetInplaceRichEditRS17;dclPNGImageListDesigner;CustomIPTransport;cxLibraryRS17;ImageListProvider;cxGridRS17;dsnap;IndyIPServer;IndyCore;clinetsuite_xe3;CloudService;dxPScxCommonRS17;FmxTeeUI;dxSpreadSheetCoreDialogsRS17;JvDB;JvRuntimeDesign;dxWizardControlRS17;dxPScxVGridLnkRS17;JclDeveloperTools;dxPScxExtCommonRS17;dxRichEditDocumentModelRS17;FlexDXE3;dxPSdxLCLnkRS17;bindcompfmx;vcldbx;dxPSRichEditControlLnkRS17;cxSchedulerGridRS17;dbrtl;dxSpreadSheetReportDesignerRS17;bindcomp;inetdb;JvPluginSystem;dxBarRS17;DBXOdbcDriver;dxBarDBNavRS17;JvCmp;dxPSdxMapControlLnkRS17;madDisAsm_;dxADOEMFRS17;JvTimeFramework;xmlrtl;WMP_Lib;ibxpress;dxDockingRS17;coolmemo;bindengine;vclactnband;FMXTee;soaprtl;OnOffSwitchPKG;dxADOServerModeRS17;bindcompvcl;wpsDPK;dxBarExtDBItemsRS17;Jcl;vclie;dxPSPrVwRibbonRS17;madExcept_;dxSpreadSheetRS17;cxSchedulerRibbonStyleEventEditorRS17;vclZipForged17;dxmdsRS17;DBXInformixDriver;Intraweb;cxSchedulerTreeBrowserRS17;dxPsPrVwAdvRS17;dxPSdxPDFViewerLnkRS17;dxdborRS17;DBXFirebirdDriver;dsnapcon;inet;JvPascalInterpreter;wpsole;vclx;DBXSybaseASADriver;dxRibbonCustomizationFormRS17;dbexpress;dxGaugeControlRS17;EurekaLogCore;JvBDE;IndyIPClient;dxRichEditControlCoreRS17;cxTreeListdxBarPopupMenuRS17;DBXSqliteDriver;dxPScxGridLnkRS17;fmx;JvDlgs;IndySystem;TeeDB;AbkDBStdBDSXE3;inetdbbde;vclib;DataSnapClient;dxPSdxSpreadSheetLnkRS17;DataSnapProviderClient;DBXSybaseASEDriver;vcl.Imaging.pngextraDpk;MSComm6Lib;wpsofficedpk;dxServerModeRS17;cxPivotGridOLAPRS17;cxSchedulerRS17;MetropolisUILiveTile;TransListViewXE3;dxPSLnksRS17;dxPSdxDBOCLnkRS17;cxVerticalGridRS17;vcldsnap;dxRichEditCoreRS17;DBXDb2Driver;dxFlowChartAdvancedCustomizeFormRS17;DBXOracleDriver;JvCore;vclribbon;acntDelphiXE3_R;fmxase;vcl;DBXMSSQLDriver;IndyIPCommon;dxPSdxOCLnkRS17;AbkStdBDSXE3;Package1;dxFlowChartDesignerRS17;JvAppFrm;DISQLite3_DXE3;inetdbxpress;webdsnap;sgcWebSocketsDXE3;Formatter;OMultiPanel_Design;dxSpreadSheetCoreConditionalFormattingDialogsRS17;WkeBrowser;JvDocking;adortl;Autocomplete_Edit;CodeAuoCompleteDpk;JvWizards;dxEMFRS17;dxSpreadSheetConditionalFormattingDialogsRS17;madBasic_;JvHMI;dxtrmdRS17;dxPScxPCProdRS17;JvBands;dxSpreadSheetCoreRS17;RaizeComponentsVclDb;AditMathActionsR_XE3;rtl;DbxClientDriver;dxTabbedMDIRS17;dxComnRS17;dxSkinsCoreRS17;dxdbtrRS17;Tee;JclContainers;dxCloudServiceLibraryRS17;dclZipForged17;JvSystem;dxorgcRS17;svnui;JvControls;IndyProtocols;DBXMySQLDriver;bindcompdbx;TeeUI;JvJans;JvPrintPreview;JvPageComps;JvStdCtrls;JvCustom;dxPScxPivotGridLnkRS17;dxSpellCheckerRS17;vcltouch;websnap;dxTileControlRS17;VclSmp;uImageEditdpk;TGPuttyLib;cxPivotGridRS17;dxRichEditControlRS17;FindDialogEx;DataSnapConnectors;dxFlowChartLayoutsRS17;RtfLabel_D7;fmxobj;XLSSpreadSheet2_DXE3;JclVcl;cxTreeListRS17;dxPSdxFCLnkRS17;svn;dxFlowChartRS17;fmxdae;dxHttpIndyRequestRS17;bdertl;dxMapControlRS17;PNGUtils;dxDBXServerModeRS17;DataSnapIndy10ServerTransport;$(DCC_UsePackage)</DCC_UsePackage>
+        <VerInfo_Keys>CompanyName=;FileDescription=;FileVersion=1.0.0.0;InternalName=;LegalCopyright=;LegalTrademarks=;OriginalFilename=;ProductName=;ProductVersion=1.0.0.0;Comments=</VerInfo_Keys>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Base_Win64)'!=''">
+        <DCC_UsePackage>dxRichEditInplaceRS17;cxPivotGridChartRS17;dxCoreRS17;dxPSDBTeeChartRS17;RaizeComponentsVcl;dxPDFViewerRS17;dxPSTeeChartRS17;dxPScxSchedulerLnkRS17;dxPSdxGaugeControlLnkRS17;DBXInterBaseDriver;DataSnapServer;DataSnapCommon;dxPScxTLLnkRS17;dxRibbonRS17;DbxCommonDriver;vclimg;dxPSdxDBTVLnkRS17;dbxcds;vcldb;cxExportRS17;dxPSCoreRS17;dxBarExtItemsRS17;dxGDIPlusRS17;dxNavBarRS17;dxSpreadSheetInplaceRichEditRS17;CustomIPTransport;cxLibraryRS17;cxGridRS17;dsnap;IndyIPServer;IndyCore;dxPScxCommonRS17;dxSpreadSheetCoreDialogsRS17;dxWizardControlRS17;dxPScxVGridLnkRS17;dxPScxExtCommonRS17;dxRichEditDocumentModelRS17;dxPSdxLCLnkRS17;bindcompfmx;dxPSRichEditControlLnkRS17;cxSchedulerGridRS17;dbrtl;dxSpreadSheetReportDesignerRS17;bindcomp;inetdb;dxBarRS17;DBXOdbcDriver;dxBarDBNavRS17;dxPSdxMapControlLnkRS17;dxADOEMFRS17;xmlrtl;ibxpress;dxDockingRS17;bindengine;vclactnband;soaprtl;dxADOServerModeRS17;bindcompvcl;dxBarExtDBItemsRS17;vclie;dxPSPrVwRibbonRS17;dxSpreadSheetRS17;cxSchedulerRibbonStyleEventEditorRS17;vclZipForged17;dxmdsRS17;DBXInformixDriver;cxSchedulerTreeBrowserRS17;dxPsPrVwAdvRS17;dxPSdxPDFViewerLnkRS17;dxdborRS17;DBXFirebirdDriver;dsnapcon;inet;vclx;DBXSybaseASADriver;dxRibbonCustomizationFormRS17;dbexpress;dxGaugeControlRS17;IndyIPClient;dxRichEditControlCoreRS17;cxTreeListdxBarPopupMenuRS17;DBXSqliteDriver;dxPScxGridLnkRS17;fmx;IndySystem;TeeDB;vclib;DataSnapClient;dxPSdxSpreadSheetLnkRS17;DataSnapProviderClient;DBXSybaseASEDriver;dxServerModeRS17;cxPivotGridOLAPRS17;cxSchedulerRS17;dxPSLnksRS17;dxPSdxDBOCLnkRS17;cxVerticalGridRS17;vcldsnap;dxRichEditCoreRS17;DBXDb2Driver;dxFlowChartAdvancedCustomizeFormRS17;DBXOracleDriver;acntDelphiXE3_R;fmxase;vcl;DBXMSSQLDriver;IndyIPCommon;dxPSdxOCLnkRS17;dxFlowChartDesignerRS17;inetdbxpress;webdsnap;dxSpreadSheetCoreConditionalFormattingDialogsRS17;adortl;dxEMFRS17;dxSpreadSheetConditionalFormattingDialogsRS17;dxtrmdRS17;dxPScxPCProdRS17;dxSpreadSheetCoreRS17;RaizeComponentsVclDb;rtl;DbxClientDriver;dxTabbedMDIRS17;dxComnRS17;dxSkinsCoreRS17;dxdbtrRS17;Tee;dxCloudServiceLibraryRS17;dxorgcRS17;IndyProtocols;DBXMySQLDriver;bindcompdbx;TeeUI;dxPScxPivotGridLnkRS17;dxSpellCheckerRS17;vcltouch;websnap;dxTileControlRS17;VclSmp;cxPivotGridRS17;dxRichEditControlRS17;DataSnapConnectors;dxFlowChartLayoutsRS17;fmxobj;cxTreeListRS17;dxPSdxFCLnkRS17;dxFlowChartRS17;fmxdae;dxHttpIndyRequestRS17;dxMapControlRS17;dxDBXServerModeRS17;DataSnapIndy10ServerTransport;$(DCC_UsePackage)</DCC_UsePackage>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1)'!=''">
+        <DCC_Define>DEBUG;$(DCC_Define)</DCC_Define>
+        <DCC_DebugDCUs>true</DCC_DebugDCUs>
+        <DCC_Optimize>false</DCC_Optimize>
+        <DCC_GenerateStackFrames>true</DCC_GenerateStackFrames>
+        <DCC_DebugInfoInExe>true</DCC_DebugInfoInExe>
+        <DCC_RemoteDebug>true</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_1_Win32)'!=''">
+        <DCC_RemoteDebug>false</DCC_RemoteDebug>
+    </PropertyGroup>
+    <PropertyGroup Condition="'$(Cfg_2)'!=''">
+        <DCC_LocalDebugSymbols>false</DCC_LocalDebugSymbols>
+        <DCC_Define>RELEASE;$(DCC_Define)</DCC_Define>
+        <DCC_SymbolReferenceInfo>0</DCC_SymbolReferenceInfo>
+        <DCC_DebugInformation>false</DCC_DebugInformation>
+    </PropertyGroup>
+    <ItemGroup>
+        <DelphiCompile Include="$(MainSource)">
+            <MainSource>MainSource</MainSource>
+        </DelphiCompile>
+        <DCCReference Include="Unit2.pas">
+            <Form>Form2</Form>
+            <FormType>dfm</FormType>
+        </DCCReference>
+        <DCCReference Include="uMyUtils.pas"/>
+        <BuildConfiguration Include="Release">
+            <Key>Cfg_2</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Base">
+            <Key>Base</Key>
+        </BuildConfiguration>
+        <BuildConfiguration Include="Debug">
+            <Key>Cfg_1</Key>
+            <CfgParent>Base</CfgParent>
+        </BuildConfiguration>
+    </ItemGroup>
+    <ProjectExtensions>
+        <Borland.Personality>Delphi.Personality.12</Borland.Personality>
+        <Borland.ProjectType/>
+        <BorlandProject>
+            <Delphi.Personality>
+                <VersionInfo>
+                    <VersionInfo Name="IncludeVerInfo">False</VersionInfo>
+                    <VersionInfo Name="AutoIncBuild">False</VersionInfo>
+                    <VersionInfo Name="MajorVer">1</VersionInfo>
+                    <VersionInfo Name="MinorVer">0</VersionInfo>
+                    <VersionInfo Name="Release">0</VersionInfo>
+                    <VersionInfo Name="Build">0</VersionInfo>
+                    <VersionInfo Name="Debug">False</VersionInfo>
+                    <VersionInfo Name="PreRelease">False</VersionInfo>
+                    <VersionInfo Name="Special">False</VersionInfo>
+                    <VersionInfo Name="Private">False</VersionInfo>
+                    <VersionInfo Name="DLL">False</VersionInfo>
+                    <VersionInfo Name="Locale">2052</VersionInfo>
+                    <VersionInfo Name="CodePage">936</VersionInfo>
+                </VersionInfo>
+                <VersionInfoKeys>
+                    <VersionInfoKeys Name="CompanyName"/>
+                    <VersionInfoKeys Name="FileDescription"/>
+                    <VersionInfoKeys Name="FileVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="InternalName"/>
+                    <VersionInfoKeys Name="LegalCopyright"/>
+                    <VersionInfoKeys Name="LegalTrademarks"/>
+                    <VersionInfoKeys Name="OriginalFilename"/>
+                    <VersionInfoKeys Name="ProductName"/>
+                    <VersionInfoKeys Name="ProductVersion">1.0.0.0</VersionInfoKeys>
+                    <VersionInfoKeys Name="Comments"/>
+                    <VersionInfoKeys Name="CFBundleName"/>
+                    <VersionInfoKeys Name="CFBundleDisplayName"/>
+                    <VersionInfoKeys Name="CFBundleIdentifier"/>
+                    <VersionInfoKeys Name="CFBundleVersion"/>
+                    <VersionInfoKeys Name="CFBundlePackageType"/>
+                    <VersionInfoKeys Name="CFBundleSignature"/>
+                    <VersionInfoKeys Name="CFBundleAllowMixedLocalizations"/>
+                    <VersionInfoKeys Name="CFBundleExecutable"/>
+                </VersionInfoKeys>
+                <Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dcloffice2k170.bpl">Microsoft Office 2000 Sample Automation Server Wrapper Components</Excluded_Packages>
+                    <Excluded_Packages Name="$(BDSBIN)\dclofficexp170.bpl">Microsoft Office XP Sample Automation Server Wrapper Components</Excluded_Packages>
+                </Excluded_Packages>
+                <Source>
+                    <Source Name="MainSource">我的按键精灵小工具.dpr</Source>
+                </Source>
+            </Delphi.Personality>
+            <Deployment/>
+            <Platforms>
+                <Platform value="Win32">True</Platform>
+                <Platform value="Win64">False</Platform>
+            </Platforms>
+        </BorlandProject>
+        <ProjectFileVersion>12</ProjectFileVersion>
+    </ProjectExtensions>
+    <Import Project="$(BDS)\Bin\CodeGear.Delphi.Targets" Condition="Exists('$(BDS)\Bin\CodeGear.Delphi.Targets')"/>
+    <Import Project="$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj" Condition="Exists('$(APPDATA)\Embarcadero\$(BDSAPPDATABASEDIR)\$(PRODUCTVERSION)\UserTools.proj')"/>
+</Project>
